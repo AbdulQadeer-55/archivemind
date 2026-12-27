@@ -1,0 +1,9 @@
+[
+  {"query": "poetry books donated", "expected": "letter-1952"},
+  {"query": "flood damage to canal", "expected": "canal-report"},
+  {"query": "school for girls", "expected": "school-notice"},
+  {"query": "train to Lahore", "expected": "rail-timetable"},
+  {"query": "شاعر اور غزل", "expected": "mushaira"},
+  {"query": "پرانی کتاب پڑھنے کی اجازت", "expected": "kutub-khana"},
+  {"query": "كسان اور گندم", "expected": "fasal"}
+]
